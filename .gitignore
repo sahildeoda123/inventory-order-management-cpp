@@ -1,0 +1,15 @@
+# Build files
+build/
+cmake-build-*/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE files
+.vscode/
